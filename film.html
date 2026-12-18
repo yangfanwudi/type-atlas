@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><body style="margin:0"><canvas id="film" width="1920" height="1080"></canvas><script type="module">
+import './src/fonts.css'
+import {paintFilm,preloadFilm} from './src/film.js'
+import {loadShortFonts,paintShort} from './src/shortfilm.js'
+const can=document.getElementById('film')
+await Promise.all([preloadFilm(),location.search.includes('short')&&loadShortFonts()])
+window.draw=t=>location.search.includes('short')?paintShort(can,9+Math.floor(t/18),t%18,true):paintFilm(can,t,true)
+window.encode=async(start,end)=>{
+ for(let f=start;f<end;f++){
+  window.draw(f/30)
+  const blob=await new Promise(ok=>can.toBlob(ok,'image/jpeg',.945))
+  const r=await fetch('/frame/'+f,{method:'POST',body:blob})
+  if(!r.ok)throw Error('frame '+f)
+ }
+}
+window.draw(0)
+</script></body></html>

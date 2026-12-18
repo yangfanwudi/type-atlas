@@ -1,0 +1,248 @@
+{
+  "siteSha256": "d8ea208f79d188cb5aa7cb5977c7aeaef44c61ce6577312a2717933bad15884e",
+  "holdFrom": 15.2,
+  "webCrossfadeFrom": 17.2,
+  "webLensCount": 0,
+  "clips": [
+    {
+      "name": "01-清州.mp4",
+      "sha256": "e49d0bf0185a07b51498ac0cf56b0e849fc75df5631b42a76dad861b366a364b",
+      "srtSha256": "b64d2b648011dbaaba340bdb6acfb711f0e09cff305d68c55b35d5c9725f4a39",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 4.77,
+      "holdDifference": 0.244
+    },
+    {
+      "name": "02-上海.mp4",
+      "sha256": "ea4d8ebe62a6b411e41334fcd2a702cfef500fa7a3b4e93781627a5a828f36a2",
+      "srtSha256": "1aaa62d24b837baa6789920565830ce588e9c358883f49840b4b9dc39af4a61e",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 6.971,
+      "holdDifference": 0.224
+    },
+    {
+      "name": "03-加尔各答.mp4",
+      "sha256": "734b6be0656e078edec24605b7d66ca0da4b83396d6c8e532fb2bf5272fa1529",
+      "srtSha256": "ffb6c1d8499014520dc99a36730734f654e2e921efb2c2fc3dadabdb7681a232",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 7.012,
+      "holdDifference": 0.298
+    },
+    {
+      "name": "04-德黑兰.mp4",
+      "sha256": "03e83b44a6908f69b463b06d7eaefedad9ce7747c85a0828b6e5a46a504c9777",
+      "srtSha256": "1e2686d4c03a5993207341fb248e4664a9d6930c026b32a82d446ac5da731046",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 6.294,
+      "holdDifference": 0.292
+    },
+    {
+      "name": "05-威尼斯.mp4",
+      "sha256": "1a2420f5e6fab4bfd6b2a120dd86bc81135112349e42f4f502e2d99fa677ba87",
+      "srtSha256": "745197da80a0f9ff4fd2c4caceec0a64e6160da736d7c36a9a31c40103751262",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 6.18,
+      "holdDifference": 0.251
+    },
+    {
+      "name": "06-伦敦.mp4",
+      "sha256": "4b4d74b9c37dadd098528980aeed73105e0966456cc6a8aa1ecb4f1f294aadcd",
+      "srtSha256": "5645d3ac406705fc175f22461473d274ecfcb7361a188797a48b88c197f7ff04",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 5.128,
+      "holdDifference": 0.231
+    },
+    {
+      "name": "07-莱顿.mp4",
+      "sha256": "57e48834f2f4771796d442d469b313640305e9e4088cf1b7112ac65013dbd775",
+      "srtSha256": "6045dd44df67c5c778b74e1bdfc34276229b0a781995501731a5d5d53ba32920",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 5.567,
+      "holdDifference": 0.249
+    },
+    {
+      "name": "08-莫斯科.mp4",
+      "sha256": "080b4b29bebee11b0898a5f3d866560b904ca3644363603824153035a5b60719",
+      "srtSha256": "432477a956b5e4758801f0c0017f7a77d633b8bcc85bbb8bb30ad9bee6ded020",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 5.628,
+      "holdDifference": 0.218
+    },
+    {
+      "name": "09-纽约.mp4",
+      "sha256": "94f586743959e4b73c4b304feba69a732b32f14709a4a7e64b4a6a8a2d333000",
+      "srtSha256": "55e00a2cdb2a36502adec8f3d4083f537f07d8c62659f5935361b539894d8bae",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 5.019,
+      "holdDifference": 0.217
+    },
+    {
+      "name": "10-哈瓦那.mp4",
+      "sha256": "d1e33114df5a5a7960a3a2ac01675432b0dfac581a5b09e5c7b1e371fb506b88",
+      "srtSha256": "d0b9aeb6f57862ffc4d26fd8b6f9daa06739425efe030ec29a0e18df1b2bdff3",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 5.784,
+      "holdDifference": 0.236
+    },
+    {
+      "name": "11-圣保罗.mp4",
+      "sha256": "fb687de090bb5ae367fe3b74b5bca6a27c26e538660cbe9042d0f4db15a592f9",
+      "srtSha256": "26046247833a1a6556d2a8c872688088a53cd0864bd0ca5e9717002ed54d98d6",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 6.093,
+      "holdDifference": 0.256
+    },
+    {
+      "name": "12-布宜诺斯艾利斯.mp4",
+      "sha256": "80bd545dce3ec1e9f180880c26384aa6a3735df60de81bf9cde4929e64144a2c",
+      "srtSha256": "c887058e4b2b7aba7586b4efad35e24466a5987afa36a175555a89d7eaae703f",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 6.631,
+      "holdDifference": 0.26
+    },
+    {
+      "name": "13-开罗.mp4",
+      "sha256": "349b699d8aefc33e1ef7bfc6db440cefeabbd05d9fa38d6fcd01d7b46aa791c1",
+      "srtSha256": "12333a1dfa6deac9b136f197d5b8ecc7097bf16649868c9dd92216f2eaf5b1e5",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 8.659,
+      "holdDifference": 0.293
+    },
+    {
+      "name": "14-拉各斯.mp4",
+      "sha256": "7cdf2964ee0c0dd529e6c2ba50b00b18e9cfe10ba62afbcce0e64afa69e2a638",
+      "srtSha256": "73ea100b0020449c57e54424ad999d53dbecf293953810d7d58c3d17c9572b42",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 6.553,
+      "holdDifference": 0.287
+    },
+    {
+      "name": "15-墨尔本.mp4",
+      "sha256": "ad80dc9667484228c24809eb38775475767a8ed1f26a7154b936ad0df48f1d34",
+      "srtSha256": "f46689575588297e65ebec746849b1afac10918a11ada1c9716d2de282d03053",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 5.058,
+      "holdDifference": 0.244
+    },
+    {
+      "name": "16-悉尼.mp4",
+      "sha256": "4fb739f33108b01e5ca2789b0d222b2ca284a0c89a8110f4677d682344a0fd93",
+      "srtSha256": "ec04d70ec1b34d92522a70a47a5ee06691964c9c0275a1b6a815d6eb00961666",
+      "frames": 540,
+      "seconds": 18,
+      "fps": 30,
+      "size": [
+        1920,
+        1080
+      ],
+      "audio": 0,
+      "webDifference": 5.622,
+      "holdDifference": 0.242
+    }
+  ]
+}

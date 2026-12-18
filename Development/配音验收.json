@@ -1,0 +1,218 @@
+{
+ "webHash": "d8ea208f79d188cb5aa7cb5977c7aeaef44c61ce6577312a2717933bad15884e",
+ "playlistHash": "67d5cc9de489e2eab1fce2a05d4bea8ff3c1a6ea239082e55fd67501eacf3a2f",
+ "inputSeconds": 269.53,
+ "removedPrefix": 1.5,
+ "newSentences": 45,
+ "speed": 1,
+ "clips": [
+  {
+   "file": "01-清州-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "98cd33d2d049466a73816a26f0fbc4ce680cbea96e034ffa0af588da3d10dc2d",
+   "sentenceEnds": [
+    4.94,
+    10.6,
+    15.71
+   ],
+   "minimumCorrelation": 0.999962,
+   "toneWindows": 0
+  },
+  {
+   "file": "02-上海-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "eaf9c4ddbaf26995c265c15768104024d1284948169b30e25f074f1bf18dbc74",
+   "sentenceEnds": [
+    4.52,
+    9.62,
+    15.37
+   ],
+   "minimumCorrelation": 0.999972,
+   "toneWindows": 0
+  },
+  {
+   "file": "03-加尔各答-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "b0dcda0151d5847acc9310361753be96160c1be46deebdd3c0825767f2ff94f8",
+   "sentenceEnds": [
+    4.57,
+    11.27,
+    15.67
+   ],
+   "minimumCorrelation": 0.99998,
+   "toneWindows": 0
+  },
+  {
+   "file": "04-德黑兰-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "a9753f957b3b3295a462877ce7b7ff746a38cf0b29827c1e2044a7b01a8c262e",
+   "sentenceEnds": [
+    4.65,
+    10.41,
+    15.19
+   ],
+   "minimumCorrelation": 0.999971,
+   "toneWindows": 0
+  },
+  {
+   "file": "05-威尼斯-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "4a6a1ddff8fdaf2f126f33db4b070dac9c15c66341ede176946431e8b3474c25",
+   "sentenceEnds": [
+    5.47,
+    10.16,
+    15.33
+   ],
+   "minimumCorrelation": 0.999984,
+   "toneWindows": 0
+  },
+  {
+   "file": "06-伦敦-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "e3bf48c99e5d19a2f2169b1054cfc2cbf9cc7e43f5e499053908b14e29bd4509",
+   "sentenceEnds": [
+    4.52,
+    8.6,
+    16.51
+   ],
+   "minimumCorrelation": 0.999852,
+   "toneWindows": 0
+  },
+  {
+   "file": "07-莱顿-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "b81402a000d64c9dc20bf73eda0dd65fa64111e61006a667cd45ff93522fdc16",
+   "sentenceEnds": [
+    3.99,
+    10.08,
+    15.2
+   ],
+   "minimumCorrelation": 0.999936,
+   "toneWindows": 0
+  },
+  {
+   "file": "08-莫斯科-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "1154e05b689a5a094094471e4428a6cc03eeb745a969ff15703b5985982e3e79",
+   "sentenceEnds": [
+    4.21,
+    9.99,
+    16.37
+   ],
+   "minimumCorrelation": 0.999945,
+   "toneWindows": 0
+  },
+  {
+   "file": "09-纽约-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "0f02077c24e9471e201f76d859d0a34c5496d3247e6f6cc3ca382a1f3a89f203",
+   "sentenceEnds": [
+    4.34,
+    9.64,
+    16.02
+   ],
+   "minimumCorrelation": 0.999923,
+   "toneWindows": 0
+  },
+  {
+   "file": "10-哈瓦那-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "eed025d14a73581b9f4ccc4ebb68a58f2ca92dbf632b8e1ce1ae9be02971a169",
+   "sentenceEnds": [
+    5.66,
+    9.97,
+    16.34
+   ],
+   "minimumCorrelation": 0.999977,
+   "toneWindows": 0
+  },
+  {
+   "file": "11-圣保罗-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "011009fc447e5e9636a28b298c67750a978b1d83c85487f692e4cc01788ec11b",
+   "sentenceEnds": [
+    4.16,
+    9.3,
+    16.74
+   ],
+   "minimumCorrelation": 0.999895,
+   "toneWindows": 0
+  },
+  {
+   "file": "12-布宜诺斯艾利斯-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "ec5dfe5c8bae829e1e04d2040a97595c088a153d989a29505f2c630d58abd81b",
+   "sentenceEnds": [
+    4.9,
+    11.08,
+    14.9
+   ],
+   "minimumCorrelation": 0.999976,
+   "toneWindows": 0
+  },
+  {
+   "file": "13-开罗-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "6b81a1da49b276c430d9808f9cbd10afe209457cc72afb8c321c11c483c658e4",
+   "sentenceEnds": [
+    3.68,
+    10.98,
+    15.95
+   ],
+   "minimumCorrelation": 0.999935,
+   "toneWindows": 0
+  },
+  {
+   "file": "14-拉各斯-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "ee56748b0c6af808b26b54578972a41f4b549df13b839a7cf8ec7935b81ee73c",
+   "sentenceEnds": [
+    4.95,
+    10.05,
+    16.12
+   ],
+   "minimumCorrelation": 0.999975,
+   "toneWindows": 0
+  },
+  {
+   "file": "15-墨尔本-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "7ecf39651ce88e38f03869fb095bf143158d27104caa0ef19c2c2a96dbebbd38",
+   "sentenceEnds": [
+    3.14,
+    9.97,
+    17.11
+   ],
+   "minimumCorrelation": 0.99987,
+   "toneWindows": 0
+  },
+  {
+   "file": "16-悉尼-配音版.mp4",
+   "seconds": 18,
+   "frames": 540,
+   "sha256": "9185771b3a054de069c0a0d4c0506c858c253c1b28c93fe1c1ffc2179da9a525",
+   "sentenceEnds": [
+    4.66,
+    10.44,
+    16.03
+   ],
+   "minimumCorrelation": 0.999977,
+   "toneWindows": 0
+  }
+ ]
+}

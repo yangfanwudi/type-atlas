@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+output/
+交付/
+.wrangler/
+
+# archives & large local deliverables
+*.zip
+*.7z
+*.rar
+
+# logs & caches
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.bak
+
+# os / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
