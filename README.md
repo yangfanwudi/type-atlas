@@ -8,15 +8,15 @@
 
 > 本仓库是**源码仓库**：`node_modules/`、`dist/`、`output/`、`交付/` 与离线单文件、视频母版、交付压缩包不纳入 Git（见 `.gitignore`）；线上版本由构建产物部署到 Cloudflare Pages。
 
-[![点击进入字里世界在线展馆](https://cdn.jsdelivr.net/gh/yangfanwudi/type-atlas@be1a86136ea8ae4bf644521553b0f62182479646/docs/media/hero.gif)](https://design.vocabfan.online/)
+[![点击进入字里世界在线展馆](https://cdn.jsdelivr.net/gh/yangfanwudi/type-atlas@9a7f2f9114e52bd39b57437b28afb4a14c7fb0ef/docs/media/hero.gif)](https://design.vocabfan.online/)
 
 ## 预览
 
 | 自由探索 · 48 城地球 | 苏黎世排字台 · 可拖拽编辑 |
 | :---: | :---: |
-| ![地球首页与城市预览](https://cdn.jsdelivr.net/gh/yangfanwudi/type-atlas@be1a86136ea8ae4bf644521553b0f62182479646/docs/media/explore.jpg) | ![苏黎世排字台](https://cdn.jsdelivr.net/gh/yangfanwudi/type-atlas@be1a86136ea8ae4bf644521553b0f62182479646/docs/media/press-lab.png) |
+| ![地球首页与城市预览](https://cdn.jsdelivr.net/gh/yangfanwudi/type-atlas@9a7f2f9114e52bd39b57437b28afb4a14c7fb0ef/docs/media/explore.jpg) | ![苏黎世排字台](https://cdn.jsdelivr.net/gh/yangfanwudi/type-atlas@9a7f2f9114e52bd39b57437b28afb4a14c7fb0ef/docs/media/press-lab.png) |
 | **16 城短片集** | **印刷工坊 · 包豪斯演绎** |
-| ![16 城短片集](https://cdn.jsdelivr.net/gh/yangfanwudi/type-atlas@be1a86136ea8ae4bf644521553b0f62182479646/docs/media/city-shorts.jpg) | ![musica viva 排印](https://cdn.jsdelivr.net/gh/yangfanwudi/type-atlas@be1a86136ea8ae4bf644521553b0f62182479646/docs/media/workshop.jpg) |
+| ![16 城短片集](https://cdn.jsdelivr.net/gh/yangfanwudi/type-atlas@9a7f2f9114e52bd39b57437b28afb4a14c7fb0ef/docs/media/city-shorts.jpg) | ![musica viva 排印](https://cdn.jsdelivr.net/gh/yangfanwudi/type-atlas@9a7f2f9114e52bd39b57437b28afb4a14c7fb0ef/docs/media/workshop.jpg) |
 
 ## 本地开发
 
