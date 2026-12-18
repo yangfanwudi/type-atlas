@@ -8,6 +8,16 @@
 
 > 本仓库是**源码仓库**：`node_modules/`、`dist/`、`output/`、`交付/` 与离线单文件、视频母版、交付压缩包不纳入 Git（见 `.gitignore`）；线上版本由构建产物部署到 Cloudflare Pages。
 
+[![点击进入字里世界在线展馆](./docs/media/hero.gif)](https://design.vocabfan.online/)
+
+## 预览
+
+| 自由探索 · 48 城地球 | 苏黎世排字台 · 可拖拽编辑 |
+| :---: | :---: |
+| ![地球首页与城市预览](./docs/media/explore.jpg) | ![苏黎世排字台](./docs/media/press-lab.png) |
+| **16 城短片集** | **印刷工坊 · 包豪斯演绎** |
+| ![16 城短片集](./docs/media/city-shorts.jpg) | ![musica viva 排印](./docs/media/workshop.jpg) |
+
 ## 本地开发
 
 使用 Node 22.12+ 或 24。
@@ -49,6 +59,7 @@ npm run preview
 ├── public/         # 图版、地球贴图、旁白与短片音轨、氛围插画
 ├── tools/          # 验收、离线打包、配音与视频导出脚本
 ├── Development/    # 技术说明、开发日志、验收数据与图版来源
+├── docs/media/     # README 预览 GIF 与真机截图
 ├── index.html      # Vite 入口
 └── package.json    # type-atlas · React / Vite / Three.js
 ```
